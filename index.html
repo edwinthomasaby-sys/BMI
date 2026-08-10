@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BMI Calculator</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="box">
+
+        <h1>BMI Calculator</h1>
+
+        <p class="subtitle">Body Mass Index</p>
+
+        <div class="form">
+
+            <div>
+                <label>Age</label>
+                <input type="number" id="age" placeholder="Enter your age">
+            </div>
+
+            <div>
+                <label>Weight (kg)</label>
+                <input type="number" id="weight" placeholder="Enter your weight">
+            </div>
+
+            <div>
+                <label>Height (cm)</label>
+                <input type="number" id="height" placeholder="Enter your height">
+            </div>
+
+            <div>
+                <label>Gender</label>
+
+                <div class="gender">
+                    <input type="radio" name="gender" value="male">
+                    <span>Male</span>
+
+                    <input type="radio" name="gender" value="female">
+                    <span>Female</span>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="buttons">
+
+            <button id="calculate" onclick="calc()">
+                Calculate
+            </button>
+
+            <button id="reset" onclick="res()">
+                Reset
+            </button>
+
+        </div>
+
+        <div class="result">
+
+            <h2>Your BMI</h2>
+
+            <h3 id="bmiValue">--</h3>
+
+            <p id="bmiStatus"></p>
+
+        </div>
+
+        <div class="info">
+
+            <h3>BMI Categories</h3>
+
+            <p>Below 18.5 → Underweight</p>
+            <p>18.5 - 24.9 → Normal</p>
+            <p>25 - 29.9 → Overweight</p>
+            <p>30 or above → Obese</p>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
